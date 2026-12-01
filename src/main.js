@@ -48,10 +48,10 @@ document.querySelector('#app').innerHTML = `
     <p id="notice" class="notice" role="status"></p>
     <div class="overview">
       <section class="progress card" aria-labelledby="progress-title">
-        <div class="section-title"><span class="badge lavender" aria-hidden="true">◔</span><h2 id="progress-title">오늘의 고리</h2></div>
+        <div class="section-title"><span class="badge badge-leaf" aria-hidden="true">◔</span><h2 id="progress-title">오늘의 고리</h2></div>
         <div class="ring"><svg viewBox="0 0 160 160" aria-hidden="true"><circle class="track" cx="80" cy="80" r="67"/><circle id="arc" cx="80" cy="80" r="67" pathLength="100" transform="rotate(-90 80 80)"/></svg>
           <div id="ring-number" class="ring-number"></div></div>
-        <div class="streak"><span class="badge peach">${icon('flame', 18)}</span><div><strong id="streak" aria-live="polite"></strong><p>하루에 하나라도 실천한 날을 세어요.</p></div></div>
+        <div class="streak"><span class="badge badge-lime">${icon('flame', 18)}</span><div><strong id="streak" aria-live="polite"></strong><p>하루에 하나라도 실천한 날을 세어요.</p></div></div>
       </section>
       <section class="checklist card" aria-labelledby="checklist-title">
         <div class="section-title with-meta"><h2 id="checklist-title">습관 체크</h2><span id="week-period" class="week-period"></span></div>
@@ -70,7 +70,7 @@ document.querySelector('#app').innerHTML = `
       </section>
     </div>
     <section id="history" class="history card" aria-labelledby="history-title">
-      <div class="history-head"><div><div class="section-title"><span class="badge lavender">${icon('calendar', 18)}</span><h2 id="history-title">지난 1년의 기록</h2></div><p>색이 진할수록 그날 실천한 습관이 많아요.</p></div>
+      <div class="history-head"><div><div class="section-title"><span class="badge badge-leaf">${icon('calendar', 18)}</span><h2 id="history-title">지난 1년의 기록</h2></div><p>색이 진할수록 그날 실천한 습관이 많아요.</p></div>
         <label class="filter">습관별 보기 <select id="habit-filter" name="habit-filter"></select></label></div>
       <p class="scroll-hint">좌우로 밀어 이전 달을 보거나, 아래에서 날짜를 선택하세요.</p>
       <div id="chart-scroll" class="chart-scroll"><div id="chart" class="chart" aria-label="날짜별 실천 기록. 아래 날짜 입력으로도 기록을 선택할 수 있어요."></div></div>
