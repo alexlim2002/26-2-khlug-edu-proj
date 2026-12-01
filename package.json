@@ -1,0 +1,7 @@
+{
+  "name": "haru-ui-gyeol",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0 --strictPort", "build": "vite build", "test": "node --test" },
+  "devDependencies": { "vite": "^7.2.0" }
+}
